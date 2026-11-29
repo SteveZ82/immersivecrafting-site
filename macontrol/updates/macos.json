@@ -3,12 +3,12 @@
   "bundleIdentifier": "it.macontrol.remote",
   "latest": {
     "version": "1.0.0",
-    "build": 57,
-    "date": "2026-11-22",
+    "build": 79,
+    "date": "2026-11-29",
     "minimumSystemVersion": "26.0",
     "url": "../downloads/MAControl.dmg",
-    "sha256": "4ee91e75c168abd47ce1ef359e221a264299e57d8d9cf8bdfa44fc160f1a926b",
-    "size": 6240396,
+    "sha256": "2467afc1b9b710fa00fd6558aa20c9f59a13650020eeee3fbf67b67c02f43148",
+    "size": 6939409,
     "notes": {
       "it": "Prima versione di MAControl per Mac: controllo remoto cifrato end-to-end da iPhone, iPad e Apple Vision Pro, in casa e da fuori casa.",
       "en": "First release of MAControl for Mac: end-to-end encrypted remote control from iPhone, iPad and Apple Vision Pro, at home and away.",
