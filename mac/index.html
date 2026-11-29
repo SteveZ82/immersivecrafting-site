@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>MAControl for Mac</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://immersivecrafting.com/mac/">
+<link rel="icon" href="/macontrol/assets/favicon.png">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px 16px;background:radial-gradient(120% 80% at 50% 0%,#1b4fb8 0%,#0a1f4d 45%,#050b1d 100%);color:#f4f6fb;font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;text-align:center}
+main{max-width:520px}
+img{width:112px;height:112px;border-radius:24px;box-shadow:0 18px 60px rgba(107,214,255,.35)}
+h1{font-size:34px;letter-spacing:-.02em;margin:22px 0 6px}
+p{margin:6px 0;color:rgba(244,246,251,.75)}
+.btn{display:inline-block;margin:22px 0 10px;padding:14px 26px;border-radius:999px;background:#2f6bff;color:#fff;font-weight:600;text-decoration:none}
+ol{text-align:left;display:inline-block;margin:14px 0 0;padding-left:22px;color:rgba(244,246,251,.85)}
+li{margin:6px 0}
+small a{color:#6bd6ff}
+</style></head>
+<body><main>
+<img src="/macontrol/assets/icon-256.png" alt="">
+<h1 id="t">MAControl for Mac</h1>
+<p id="s">Free · macOS 26 or later</p>
+<a class="btn" id="b" href="/macontrol/downloads/MAControl.dmg" download>Download</a>
+<div id="steps"><ol><li id="s1">Open MAControl.dmg</li><li id="s2">Drag MAControl to Applications</li><li id="s3">Open it and allow the requested permissions</li></ol></div>
+<p><small><a id="more" href="/macontrol/">immersivecrafting.com/macontrol</a></small></p>
+</main>
+<script>
+var T={
+en:["MAControl for Mac","Free · macOS 26 or later","Download","Open MAControl.dmg","Drag MAControl to Applications","Open it and allow the requested permissions","Your download has started.","Open this address on your Mac: immersivecrafting.com/mac"],
+it:["MAControl per Mac","Gratuita · macOS 26 o successivo","Scarica","Apri MAControl.dmg","Trascina MAControl in Applicazioni","Aprila e concedi i permessi richiesti","Il download è partito.","Apri questo indirizzo sul Mac: immersivecrafting.com/mac"],
+de:["MAControl für Mac","Kostenlos · macOS 26 oder neuer","Laden","Öffne MAControl.dmg","Zieh MAControl in den Ordner „Programme“","Öffne die App und erteile die angefragten Berechtigungen","Der Download hat begonnen.","Öffne diese Adresse auf deinem Mac: immersivecrafting.com/mac"],
+es:["MAControl para Mac","Gratis · macOS 26 o posterior","Descargar","Abre MAControl.dmg","Arrastra MAControl a Aplicaciones","Ábrela y concede los permisos que pide","La descarga ha comenzado.","Abre esta dirección en tu Mac: immersivecrafting.com/mac"],
+fr:["MAControl pour Mac","Gratuit · macOS 26 ou version ultérieure","Télécharger","Ouvrez MAControl.dmg","Faites glisser MAControl dans Applications","Ouvrez-la et accordez les autorisations demandées","Le téléchargement a commencé.","Ouvrez cette adresse sur votre Mac : immersivecrafting.com/mac"],
+"pt-BR":["MAControl para Mac","Grátis · macOS 26 ou posterior","Baixar","Abra o MAControl.dmg","Arraste o MAControl para Aplicativos","Abra o app e conceda as permissões solicitadas","O download começou.","Abra este endereço no seu Mac: immersivecrafting.com/mac"],
+ja:["Mac用MAControl","無料 · macOS 26以降","ダウンロード","MAControl.dmgを開きます","MAControlを「アプリケーション」にドラッグします","アプリを開き、求められたアクセス権を許可します","ダウンロードを開始しました。","Macでこのアドレスを開いてください：immersivecrafting.com/mac"],
+ko:["Mac용 MAControl","무료 · macOS 26 이상","다운로드","MAControl.dmg를 엽니다","MAControl을 응용 프로그램으로 드래그합니다","앱을 열고 요청된 권한을 허용합니다","다운로드가 시작되었습니다.","Mac에서 이 주소를 여세요: immersivecrafting.com/mac"],
+ru:["MAControl для Mac","Бесплатно · macOS 26 или новее","Загрузить","Откройте MAControl.dmg","Перетащите MAControl в папку «Программы»","Откройте приложение и предоставьте запрошенные разрешения","Загрузка началась.","Откройте этот адрес на Mac: immersivecrafting.com/mac"],
+"zh-Hans":["Mac 版 MAControl","免费 · macOS 26 或更高版本","下载","打开 MAControl.dmg","将 MAControl 拖到“应用程序”","打开 App 并授予所需权限","下载已开始。","请在 Mac 上打开此地址：immersivecrafting.com/mac"]};
+var n=(navigator.language||"en"),k=n.slice(0,2);
+var L=T[n]||(k==="zh"?T["zh-Hans"]:k==="pt"?T["pt-BR"]:T[k])||T.en;
+document.documentElement.lang=n;
+["t","s","b","s1","s2","s3"].forEach(function(id,i){document.getElementById(id).textContent=L[i]});
+document.title=L[0];
+var isMac=/Mac/.test(navigator.platform)&&!(navigator.maxTouchPoints>1);
+if(isMac){
+  document.getElementById("s").textContent=L[6]+" · "+L[1];
+  setTimeout(function(){location.href="/macontrol/downloads/MAControl.dmg"},700);
+}else{
+  document.getElementById("s").textContent=L[7];
+}
+</script>
+</body></html>
