@@ -3,23 +3,23 @@
   "bundleIdentifier": "it.macontrol.remote",
   "latest": {
     "version": "1.0.0",
-    "build": 80,
+    "build": 81,
     "date": "2026-11-30",
     "minimumSystemVersion": "26.0",
     "url": "../downloads/MAControl.dmg",
-    "sha256": "a8466a1ca5f1d45611b6873919383ecec2cef8d6d5b002120e5b10735a16c67c",
-    "size": 6951213,
+    "sha256": "29e949f652653cc4d3c44ab0f3b5c2b4b7ce00d4bb34f17bb9130695ec31be67",
+    "size": 6966214,
     "notes": {
-      "it": "Aggiornamenti più affidabili: vengono proposti solo quando nessun dispositivo è collegato al Mac, durante l’installazione MAControl non accetta nuove connessioni e si riapre sempre da solo.",
-      "en": "More reliable updates: they’re offered only when no device is connected to the Mac, MAControl accepts no new connections while installing, and it always reopens on its own.",
-      "de": "Zuverlässigere Updates: Sie werden nur angeboten, wenn kein Gerät mit dem Mac verbunden ist. Während der Installation nimmt MAControl keine neuen Verbindungen an und öffnet sich danach immer von selbst wieder.",
-      "es": "Actualizaciones más fiables: solo se ofrecen cuando no hay ningún dispositivo conectado al Mac, durante la instalación MAControl no acepta conexiones nuevas y siempre se vuelve a abrir solo.",
-      "fr": "Mises à jour plus fiables : elles ne sont proposées que lorsqu’aucun appareil n’est connecté au Mac. Pendant l’installation, MAControl n’accepte aucune nouvelle connexion et se rouvre toujours tout seul.",
-      "pt-BR": "Atualizações mais confiáveis: são oferecidas só quando nenhum dispositivo está conectado ao Mac, durante a instalação o MAControl não aceita novas conexões e sempre reabre sozinho.",
-      "ja": "アップデートの信頼性が向上：Macに接続中のデバイスがないときだけ表示されます。インストール中、MAControlは新しい接続を受け付けず、完了後は必ず自動で再び開きます。",
-      "ko": "더 안정적인 업데이트: Mac에 연결된 기기가 없을 때만 제안됩니다. 설치하는 동안 MAControl은 새 연결을 받지 않으며 항상 스스로 다시 열립니다.",
-      "ru": "Более надежные обновления: они предлагаются, только когда к Mac не подключено ни одно устройство. Во время установки MAControl не принимает новые подключения и всегда сам открывается снова.",
-      "zh-Hans": "更新更可靠：仅在没有设备连接到这台 Mac 时才会提示更新；安装期间，MAControl 不接受新的连接，并且总会自动重新打开。"
+      "it": "Il controllo da Mac a Mac (ruolo Client) è ora segnalato come Beta, gratis finché è in beta. Aggiornamenti più affidabili: proposti solo quando nessun dispositivo è collegato, senza nuove connessioni durante l’installazione.",
+      "en": "Mac-to-Mac control (Client role) is now marked as Beta and is free while in beta. More reliable updates: offered only when no device is connected, with no new connections while installing.",
+      "de": "Die Steuerung von Mac zu Mac (Rolle „Client“) ist jetzt als Beta gekennzeichnet und während der Beta kostenlos. Zuverlässigere Updates: Sie werden nur angeboten, wenn kein Gerät verbunden ist, und während der Installation sind keine neuen Verbindungen möglich.",
+      "es": "El control de Mac a Mac (función Cliente) aparece ahora como Beta y es gratis mientras esté en beta. Actualizaciones más fiables: solo se ofrecen cuando no hay ningún dispositivo conectado y no se aceptan conexiones nuevas durante la instalación.",
+      "fr": "Le contrôle de Mac à Mac (rôle Client) est désormais signalé comme Bêta et reste gratuit pendant la bêta. Mises à jour plus fiables : proposées uniquement quand aucun appareil n’est connecté, sans nouvelle connexion pendant l’installation.",
+      "pt-BR": "O controle de Mac para Mac (função Cliente) agora aparece como Beta e é grátis enquanto estiver em beta. Atualizações mais confiáveis: oferecidas só quando nenhum dispositivo está conectado, sem novas conexões durante a instalação.",
+      "ja": "MacからMacへの操作（クライアント）がベータとして表示されるようになり、ベータ期間中は無料です。アップデートの信頼性も向上：接続中のデバイスがないときだけ表示され、インストール中は新しい接続を受け付けません。",
+      "ko": "Mac에서 Mac으로 제어하는 기능(클라이언트 역할)이 이제 베타로 표시되며 베타 기간 동안 무료입니다. 더 안정적인 업데이트: 연결된 기기가 없을 때만 제안되며 설치 중에는 새 연결을 받지 않습니다.",
+      "ru": "Управление Mac с другого Mac (роль «Клиент») теперь отмечено как бета-версия и бесплатно, пока функция в бета-версии. Более надежные обновления: они предлагаются, только когда не подключено ни одно устройство, а во время установки новые подключения не принимаются.",
+      "zh-Hans": "从 Mac 控制 Mac（客户端角色）现已标记为 Beta 版，在 Beta 测试期间免费。更新更可靠：仅在没有设备连接时提示，安装期间不接受新的连接。"
     }
   }
 }
