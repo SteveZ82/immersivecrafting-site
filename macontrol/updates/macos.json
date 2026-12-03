@@ -3,23 +3,23 @@
   "bundleIdentifier": "it.macontrol.remote",
   "latest": {
     "version": "1.0.0",
-    "build": 83,
-    "date": "2026-12-01",
+    "build": 84,
+    "date": "2026-12-03",
     "minimumSystemVersion": "26.0",
     "url": "../downloads/MAControl.dmg",
-    "sha256": "565cf8a6f537f762adf9fab10c75dc3b66cd940ecaa5029b84872a7f12ef7b58",
-    "size": 6990757,
+    "sha256": "7f4e7a77387389229ee83a3096845e019a4d4b92092dcc7f9396f173189fc2c0",
+    "size": 6985991,
     "notes": {
-      "it": "Il controllo da Mac a Mac (ruolo Client) è ora segnalato come Beta, gratis finché è in beta. Aggiornamenti più affidabili: proposti solo quando nessun dispositivo è collegato, senza nuove connessioni durante l’installazione. Risolto un arresto anomalo aprendo le Preferenze dalla finestra del Client. Dispositivi abbinati più sicuri: l'elenco non si perde più e revocare chiede conferma.",
-      "en": "Mac-to-Mac control (Client role) is now marked as Beta and is free while in beta. More reliable updates: offered only when no device is connected, with no new connections while installing. Fixes a crash when opening Preferences from the Client window. Safer paired devices: the list can no longer be lost, and revoking asks for confirmation.",
-      "de": "Die Steuerung von Mac zu Mac (Rolle „Client“) ist jetzt als Beta gekennzeichnet und während der Beta kostenlos. Zuverlässigere Updates: Sie werden nur angeboten, wenn kein Gerät verbunden ist, und während der Installation sind keine neuen Verbindungen möglich. Behebt einen Absturz beim Öffnen der Einstellungen im Client-Fenster. Sicherere gekoppelte Geräte: Die Liste geht nicht mehr verloren, und das Widerrufen erfordert eine Bestätigung.",
-      "es": "El control de Mac a Mac (función Cliente) aparece ahora como Beta y es gratis mientras esté en beta. Actualizaciones más fiables: solo se ofrecen cuando no hay ningún dispositivo conectado y no se aceptan conexiones nuevas durante la instalación. Se corrige un cierre inesperado al abrir Preferencias desde la ventana del Cliente. Dispositivos enlazados más seguros: la lista ya no se pierde y revocar pide confirmación.",
-      "fr": "Le contrôle de Mac à Mac (rôle Client) est désormais signalé comme Bêta et reste gratuit pendant la bêta. Mises à jour plus fiables : proposées uniquement quand aucun appareil n’est connecté, sans nouvelle connexion pendant l’installation. Corrige un plantage à l’ouverture des Préférences depuis la fenêtre du Client. Appareils jumelés plus sûrs : la liste ne peut plus être perdue et la révocation demande une confirmation.",
-      "pt-BR": "O controle de Mac para Mac (função Cliente) agora aparece como Beta e é grátis enquanto estiver em beta. Atualizações mais confiáveis: oferecidas só quando nenhum dispositivo está conectado, sem novas conexões durante a instalação. Corrige uma falha ao abrir as Preferências pela janela do Cliente. Dispositivos emparelhados mais seguros: a lista não se perde mais e revogar pede confirmação.",
-      "ja": "MacからMacへの操作（クライアント）がベータとして表示されるようになり、ベータ期間中は無料です。アップデートの信頼性も向上：接続中のデバイスがないときだけ表示され、インストール中は新しい接続を受け付けません。クライアントのウインドウから環境設定を開くとアプリが終了する問題を修正しました。ペアリング済みデバイスがより安全に：リストが失われることはなくなり、取り消す前に確認が表示されます。",
-      "ko": "Mac에서 Mac으로 제어하는 기능(클라이언트 역할)이 이제 베타로 표시되며 베타 기간 동안 무료입니다. 더 안정적인 업데이트: 연결된 기기가 없을 때만 제안되며 설치 중에는 새 연결을 받지 않습니다. 클라이언트 윈도우에서 환경설정을 열 때 앱이 종료되는 문제를 수정했습니다. 페어링된 기기 관리 개선: 목록이 더 이상 사라지지 않으며 해제 전에 확인을 요청합니다.",
-      "ru": "Управление Mac с другого Mac (роль «Клиент») теперь отмечено как бета-версия и бесплатно, пока функция в бета-версии. Более надежные обновления: они предлагаются, только когда не подключено ни одно устройство, а во время установки новые подключения не принимаются. Исправлен сбой при открытии настроек из окна клиента. Связанные устройства надежнее: список больше не теряется, а отзыв доступа требует подтверждения.",
-      "zh-Hans": "从 Mac 控制 Mac（客户端角色）现已标记为 Beta 版，在 Beta 测试期间免费。更新更可靠：仅在没有设备连接时提示，安装期间不接受新的连接。修复了从客户端窗口打开偏好设置时 App 崩溃的问题。已配对设备更安全：列表不会再丢失，撤销前会要求确认。"
+      "it": "Su macOS 27 il permesso per controllare mouse e tastiera è indicato con il nome che ha ora in Impostazioni di Sistema: «Controllo del dispositivo e accesso ai dati». Più facile trovarlo se lo attivi a mano.",
+      "en": "On macOS 27 the permission to control the mouse and keyboard is now shown with its current name in System Settings: “Device Control and Data Access”. Easier to find if you turn it on manually.",
+      "de": "Unter macOS 27 wird die Berechtigung zum Steuern von Maus und Tastatur jetzt mit ihrem aktuellen Namen in den Systemeinstellungen angezeigt: „Gerätesteuerung und Datenzugriff“. So ist sie leichter zu finden, wenn du sie manuell aktivierst.",
+      "es": "En macOS 27, el permiso para controlar el ratón y el teclado aparece ahora con su nombre actual en Ajustes del Sistema: «Control de dispositivos y acceso a datos». Más fácil de encontrar si lo activas manualmente.",
+      "fr": "Sous macOS 27, l’autorisation de contrôler la souris et le clavier est désormais indiquée par son nom actuel dans Réglages Système : « Contrôle de l’appareil et accès aux données ». Plus facile à trouver si vous l’activez manuellement.",
+      "pt-BR": "No macOS 27, a permissão para controlar o mouse e o teclado agora aparece com o nome atual nos Ajustes do Sistema: “Controle do Dispositivo e Acesso a Dados”. Mais fácil de encontrar se você ativar manualmente.",
+      "ja": "macOS 27では、マウスとキーボードを操作するための許可が、システム設定での現在の名称「デバイスの制御とデータへのアクセス」で表示されるようになりました。手動で有効にするときに見つけやすくなります。",
+      "ko": "macOS 27에서 마우스와 키보드를 제어하는 권한이 시스템 설정의 현재 이름인 ‘기기 제어 및 데이터 접근’으로 표시됩니다. 직접 켤 때 더 쉽게 찾을 수 있습니다.",
+      "ru": "В macOS 27 разрешение на управление мышью и клавиатурой теперь указано под своим текущим названием в Системных настройках: «Управление устройством и доступ к данным». Его проще найти, если включать вручную.",
+      "zh-Hans": "在 macOS 27 上，控制鼠标和键盘的权限现在以“系统设置”中的当前名称显示：“设备控制和数据访问”。手动开启时更容易找到。"
     }
   }
 }
