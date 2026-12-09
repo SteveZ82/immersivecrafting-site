@@ -344,7 +344,7 @@ footer .maker{display:flex;gap:16px}
   <p class="lead">iPhone、iPad、Apple Vision ProからMacを操作。Macのデスクトップが画面に合わせて形を変え、iPhoneと同じように入力でき、すべてがエンドツーエンドで暗号化されて届きます。60&nbsp;fpsでなめらか、ポートを開ける必要もありません。<sup class="fn"><a href="#fn1">1</a></sup></p>
   <div class="cta">
    <a class="btn btn-primary" href="#pricing">無料で試す</a>
-   <a class="btn btn-ghost" href="../downloads/MAControl.dmg" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Mac版をダウンロード<span class="ver">v1.1.1</span></a>
+   <a class="btn btn-ghost" href="../downloads/MAControl.dmg" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Mac版をダウンロード<span class="ver">v1.1.2</span></a>
   </div>
   <p class="cta-note">Mac版は無料 · macOS 26以降 · クライアントはダウンロード無料：3日間のトライアル後、サブスクリプションまたは買い切り、広告なし</p>
  </div>
@@ -360,7 +360,7 @@ footer .maker{display:flex;gap:16px}
   <div class="head rv"><div class="eyebrow">Macの3つの見かた</div><h2 class="display">あなたのMacを、 <span class="grad">あなたの画面のかたちに。</span></h2><p class="lead">その時に合った表示を選び、接続したままいつでも切り替えられます。</p></div>
   <div class="cases">
    <div class="case wide rv">
-    <div><div class="num">1</div><span class="newtag">新機能</span><h3>iPhone · iPad</h3><p>Macのデスクトップが、画面とまったく同じかたちに。ウインドウ、Dock、メニューバーが読みやすいサイズで、端から端まで並び直します。終了すると、Macは自動で元の解像度に戻ります。</p></div>
+    <div><div class="num">1</div><span class="newtag">新機能</span><h3>iPhone · iPad</h3><p>Macのデスクトップが、画面とまったく同じかたちに。ウインドウ、Dock、メニューバーが読みやすいサイズで、端から端まで並び直します。終了すると、Macは自動で元の解像度に戻ります。iPhoneを縦にしても横にしても、Macがついてきます。</p></div>
     <div class="dev land"><img src="../assets/iphone-full.jpg" alt="iPhoneモードで、画面に合わせて形を変えたMacのデスクトップを表示する横向きのiPhone" loading="lazy" width="1800" height="828"></div>
    </div>
    <div class="case tall rv">
@@ -368,7 +368,7 @@ footer .maker{display:flex;gap:16px}
     <div class="dev port"><img src="../assets/iphone-crop.jpg" alt="Matchモードで、Macのデスクトップの一部を表示する縦向きのiPhone" loading="lazy" width="720" height="1565"></div>
    </div>
    <div class="case tall rv">
-    <div><div class="num">3</div><h3>App Context</h3><p>アプリをひとつだけ、手元のデバイスに合わせたウインドウサイズで。iPhoneのアプリのような使い心地なのに、動いているのはMacです。</p></div>
+    <div><div class="num">3</div><span class="newtag">新機能</span><h3>App Context</h3><p>1つのアプリだけを表示。ウインドウが縦向きでも横向きでも画面の形に合わせて広がり、読みやすいサイズで画面いっぱいに表示されます。iPhoneのアプリのようでいて、実際はMacで動いています。終了するとアプリのリストに戻ります。</p></div>
     <div class="dev port"><img src="../assets/iphone-app.jpg" alt="App Contextモードで、Macのアプリをひとつだけ表示する縦向きのiPhone" loading="lazy" width="720" height="1565"></div>
    </div>
   </div>
@@ -477,6 +477,13 @@ footer .maker{display:flex;gap:16px}
     <p>MAControlはビデオ通話と同じようにネットワークを読み取ります。本当の混雑とモバイル通信によくある揺らぎを見分けて動きのなめらかさを保ち、本当に必要なときだけ精細さを下げます。</p>
     <div class="chips cy"><span>画質を自動調整</span><span>低遅延HEVC</span><span>なめらかさ優先</span></div>
    </div>
+   <div class="card c6 glow-sun rv" id="audio">
+    <span class="newtag">新機能</span>
+    <div class="eyebrow">オーディオ</div>
+    <h3>Macの音も聴ける。</h3>
+    <p>ビデオ、音楽、通話、通知音が、手元のデバイスでリアルタイムに再生されます。音声はほかのデータと同じく暗号化され、使用中のデバイスにだけ届きます。設定でオフにすることもできます。</p>
+    <div class="chips cy"><span>リアルタイムオーディオ</span><span>Opus · 48 kHzステレオ</span><span>設定でオン/オフ</span></div>
+   </div>
    <div class="card c6 p2p glow-blue rv" id="peer-to-peer">
     <div>
      <div class="eyebrow">Peer to Peer</div>
@@ -534,8 +541,8 @@ footer .maker{display:flex;gap:16px}
      <li>セキュリティ通知とアクセスログ</li>
      <li>macOS 26以降が必要</li>
     </ul>
-    <a class="btn btn-ghost" href="../downloads/MAControl.dmg" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>.dmgをダウンロード<span class="ver">v1.1.1</span></a>
-    <div class="fine">バージョン1.1.1（117）· 6.2 MB · IntelおよびAppleシリコン · Appleによる公証済み</div>
+    <a class="btn btn-ghost" href="../downloads/MAControl.dmg" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>.dmgをダウンロード<span class="ver">v1.1.2</span></a>
+    <div class="fine">バージョン1.1.2（127）· 6.2 MB · IntelおよびAppleシリコン · Appleによる公証済み</div>
    </div>
    <div class="plan hot rv">
     <span class="tag">Launch Week promo −50% · 3日間の無料トライアル</span>
@@ -545,6 +552,7 @@ footer .maker{display:flex;gap:16px}
     <ul>
      <li>iPhone/iPad、Match、App Contextモード</li>
      <li>iPhoneと同じテキスト編集</li>
+     <li>Macの音をデバイスで</li>
      <li>iPhone Duoのラップトップモード</li>
      <li>iPhoneをVision Proのトラックパッドとキーボードに</li>
      <li>ポスト量子エンドツーエンド暗号化</li>
@@ -625,7 +633,7 @@ footer .maker{display:flex;gap:16px}
  <p class="lead center rv" style="margin-top:18px">ダウンロードは無料、<b style="color:var(--text)">3日間の無料トライアル</b>付き。その後は月額€0.99から、または€9.99の買い切りでずっと。広告なし。<sup class="fn"><a href="#fn7">7</a></sup></p>
  <div class="cta rv">
   <a class="btn btn-primary" href="#" data-appstore>App Storeで入手</a>
-  <a class="btn btn-ghost" href="../downloads/MAControl.dmg" download>Mac版をダウンロード<span class="ver">v1.1.1</span></a>
+  <a class="btn btn-ghost" href="../downloads/MAControl.dmg" download>Mac版をダウンロード<span class="ver">v1.1.2</span></a>
  </div>
 </section>
 </main>
